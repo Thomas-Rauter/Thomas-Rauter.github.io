@@ -5,37 +5,63 @@ title: About Me
 
 # About Me
 
-Hello, I’m **Thomas Rauter**, a **bioinformatics scientist** who also builds 
-**research software**. I am doing my PhD in Bioinformatics at the Paris Lodron 
-University of Salzburg, Austria, where I work on the statistical analysis of 
-time-series omics data and on interpretable deep learning for molecular networks.
+Hello, I’m **Thomas Rauter**. I am doing my PhD in Bioinformatics at the 
+Paris Lodron University of Salzburg, Austria.
 
-## What I Bring to the Table
+## My Profile
 
-My profile combines two skill sets that usually come from different people:
-the scientific depth to design, carry out, and critically evaluate a
-scientific analysis, and the software engineering skills to turn that
-analysis into robust, reusable tools that other scientists can rely on.
+- **Data analysis** is my main job. I design analyses, apply suitable 
+  statistical and machine learning methods, and critically evaluate what the 
+  results do and do not show.
+- **Methods development**: In a second project, I develop methods for 
+  interpretable deep learning on molecular networks.
+- **Open source software**: Apart from that, I build R and Python packages 
+  that others use in their own work.
+- **Education and self-study**: My university education is in molecular 
+  biology and biotechnology. On top of it, I built my statistics and machine 
+  learning literacy through self-study.
 
-### Science: Statistical Modeling and Machine Learning
+### Data Analysis
 
-- **Linear models and splines**: Linear models are the backbone of 
-  bioinformatics research, and I worked a lot with them. A key part 
-  of my PhD 
-  was combining linear models with spline modeling to capture nonlinear 
-  changes of molecular features such as transcripts and proteins over time. 
-  This work is the basis of my R package [SplineOmics](packages.html) which 
-  I developed in specific for our research consortium.
-- **Interpretable neural networks**: My second focus is knowledge-primed 
-  neural networks (KPNNs), whose architecture mirrors a known molecular 
-  network, so every hidden node corresponds to a named gene or protein. This 
-  makes it possible to ask not only *what* a model predicts but *which 
-  molecular entities* it relies on. For this, I developed the Python package 
-  [kpnn2](packages.html). A publication on this work is coming soon.
-- **Broad statistics and machine learning literacy**: Beyond these two focus 
-  areas, I constantly apply a wide range of statistical and machine learning 
-  methods in my work, and I sharpen these skills in 
-  [data science challenges](challenges.html).
+Most of my work is data analysis. In our research consortium, which studies 
+the glycosylation of an antibody produced in Chinese hamster ovary (CHO) 
+cells, I am responsible for the data analysis and modeling.
+
+A key part of this work is time-series omics data: finding molecular 
+features, such as transcripts and proteins, whose levels change over time. 
+For this, I apply established methods, combining linear models with splines 
+and testing for significant changes with limma. To make this analysis easy 
+to reuse within the consortium, I packaged it into the R package 
+[SplineOmics](packages.html).
+
+### Methods Development: Interpretable Deep Learning
+
+In my second project, the focus is not on analyzing data but on developing 
+new methods for analyzing it. I work on knowledge-primed neural networks 
+(KPNNs), whose architecture mirrors a known molecular network, so every 
+hidden node corresponds to a named gene or protein. This makes it possible 
+to ask not only *what* a model predicts but *which molecular entities* it 
+relies on. As part of this work, I developed the Python package 
+[kpnn2](packages.html). A publication on this work is coming soon.
+
+### Open Source Software
+
+I developed several R and Python packages that others use in their own work: 
+[SplineOmics, scholid, scholidonline, and kpnn2](packages.html). Three of 
+them are published on CRAN or PyPI. I build them to the standards of 
+production software, with automated tests, continuous integration, and full 
+documentation websites.
+
+### Statistics and Machine Learning Literacy
+
+My university education was in molecular biology and biotechnology, not in 
+statistics or computer science. I built my statistics and machine learning 
+literacy on top of it through self-study, with [courses](courses.html), 
+[books](books.html), and hands-on practice.
+
+- **Broad statistics and machine learning literacy**: In my work, I apply a 
+  wide range of statistical and machine learning methods, and I sharpen 
+  these skills in [data science challenges](challenges.html).
 - **Causal inference**: On my own initiative, I studied causal inference in 
   the framework of Judea Pearl, including causal diagrams (DAGs), the 
   do-operator, and the backdoor criterion. My particular focus was how to 
@@ -48,14 +74,6 @@ analysis into robust, reusable tools that other scientists can rely on.
   methods in my research, but I keep deepening my knowledge, and it shapes how 
   I read any analysis: does it show correlation or causation?
 
-### Software: Packages Used by Other Scientists
-
-I developed several R and Python packages that other scientists use in their 
-own research: [SplineOmics, scholid, scholidonline, and kpnn2](packages.html). 
-Three of them are published on CRAN or PyPI. I build them to the standards of 
-production software, with automated tests, continuous integration, and full 
-documentation websites.
-
 ## Background
 
 I hold a bachelor’s degree in Molecular Biology from Graz and a master’s degree in Biotechnology, 
@@ -65,17 +83,18 @@ This passion led me to specialize in bioinformatics for my PhD research.
 ## Current Work
 
 As part of my PhD, I:
-- Develop statistical methods for time-series omics data, based on linear 
-  models and splines.
-- Build interpretable neural networks for molecular networks.
+- Analyze the data of our research consortium, such as time-series omics 
+  data, using established statistical methods like linear models and splines.
 - Model CHO cells to improve biotechnological processes.
+- Develop methods for interpretable deep learning on molecular networks.
+- Build open source software packages in R and Python.
 
 
 ## Strengths
 
 - **Autodidactic Learning**: I have a proven ability to teach myself complex 
   technical topics through independent study. With a formal background in 
-  biology, I transitioned into bioinformatics without relying on additional 
+  biology, I moved into computational work without relying on additional 
   university coursework. By leveraging online resources, technical 
   documentation, and hands-on experimentation, I developed expertise in  
   statistical modeling, data analysis, and machine learning using Python and 
@@ -88,7 +107,7 @@ As part of my PhD, I:
   just a habit—it’s a conscious strategy. Long-term projects live or die by 
   their organization, and I make sure mine stay alive.
 - **Patience**: Structured work over time requires patience, and I’ve always had
-  a strong sense of that. Progress in research is often slow 
+  a strong sense of that. Progress on long-term projects is often slow 
   and incremental, so staying focused on the bigger picture is essential.
 - **Creativity**: I tend to think in unconventional ways, which often leads to 
   efficient or elegant solutions. For example, back in school, I’d sometimes 
@@ -122,9 +141,9 @@ molecular network) in PyTorch.
 
 ### R programming
 
-R is the number one language in bioinformatics and therefore I use it a lot 
-in my daily work. I did a multitude of statistical analyses with it, and 
-also wrote the R packages [SplineOmics, scholid, and scholidonline](packages.html).
+R is my main language for statistical analysis, and I use it in my daily 
+work. I did a multitude of statistical analyses with it, and also wrote the 
+R packages [SplineOmics, scholid, and scholidonline](packages.html).
 
 
 ## Softskills

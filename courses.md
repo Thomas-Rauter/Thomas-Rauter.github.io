@@ -6,7 +6,7 @@ title: Courses
 # Courses
 
 Welcome to the courses section of my portfolio. Here, I want to highlight 
-selected courses I took to improve my professional (bioinformatics) skills.
+selected courses I took to improve my professional skills.
 
 
 ## Self-Directed Learning

@@ -18,8 +18,8 @@ education (school and academic degrees).
 **Overview**  
 In my PhD, I am responsible for data analysis and modeling within our research
 consortium, where we study the glycosylation of the NISTmAb antibody produced in
-NISTCHO cells. Additionally, I pursue an own project, where I work in
-interpretable deep learning. I work in the 
+NISTCHO cells. Additionally, I pursue my own project, in which I develop
+methods for interpretable deep learning. I work in the 
 [research group of Prof. Nikolaus Fortelny](https://www.plus.ac.at/biowissenschaften/der-fachbereich/arbeitsgruppen/fortelny/)
 
 
